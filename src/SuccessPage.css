@@ -1,0 +1,29 @@
+.success-page {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.success-page h2 {
+  font-size: 28px;
+  color: #28a745;
+  margin-bottom: 20px;
+}
+
+.success-page p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.home-btn {
+  background: linear-gradient(90deg, #ff3f6c, #ff6f91);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.home-btn:hover {
+  background: linear-gradient(90deg, #e6325d, #ff3f6c);
+}
